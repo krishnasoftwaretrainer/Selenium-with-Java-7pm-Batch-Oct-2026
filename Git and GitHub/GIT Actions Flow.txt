@@ -1,0 +1,78 @@
+Where should you save this file: Create the following folder and file:
+
+YourPlaywrightProject/
+
+.github/
+
+workflows/
+
+playwright.yml
+
+=====================
+GitHub Actions automatically:
+1. Downloads your project from GitHub.
+2. Installs Node.js.
+3. Installs project dependencies.
+4. Installs Playwright browsers.
+5. Executes your Playwright test cases.
+6. Displays the test results as Passed or Failed.
+
+==============
+Step 8: Prepare your project for GitHub
+8.1 Create a .gitignore file
+Create .gitignore in the project root:
+node_modules/
+playwright-report/
+test-results/
+.env
+===========
+
+name: Playwright Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    name: Run Playwright Tests
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        run: npx playwright install chromium
+
+      - name: Run Playwright tests
+        run: npx playwright test
+
+      - name: Upload Playwright HTML report
+        uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: playwright-html-report
+          path: playwright-report/
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Upload test results and failure evidence
+        uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: playwright-test-results
+          path: test-results/
+          retention-days: 14
+          if-no-files-found: ignore

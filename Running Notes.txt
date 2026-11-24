@@ -1152,3 +1152,109 @@ dependency->.jar
 
 BDD Cucumber:
 ------------s
+
+BDD Cucumber: vs Hybrid
+------------
+Behaviour Driven Development
+
+Gherkin Language
+Given 
+When 
+And 
+Then 
+
+Manual TestCases into Automation Script:SDET/ATE
+Generate/Write 
+Maintain 
+
+Business or Marketing Team:BA 
+
+Valid Login Page
+
+Features or Feature File:Gherkin Language[English]
+
+BA vs ATE 
+Given 
+When 
+And 
+Then 
+
+Stepdefinations:Empty Methods:Script
+
+Feature File 
+Step Definition
+Test Runner 
+Automation Script Excuted 
+
+Swagvalidlogin.feature
+
+Feature:SwagLabs Login Functionality 
+Scenario:SwagLabs Valid Login
+Given user is on SwagLabs Login Page 
+When user enters valid username "standard_user" 
+And user enters valid password "secret_sauce"
+And user clicks on login button
+Then user should be redirect to Products page
+
+
+CI/CD:
+-----
+Continues Integration and Continues Delivery/Deployment 
+
+Development:Software Developers:
+Testing:QA:
+Cloud:Delivery/Deployment 
+
+Git:Version Control System
+Github:Cloud Repo:Web App,DeskTop
+GithubActions:CI/CD Tool 
+
+Upload:push 
+Download:pull 
+
+Local File
+Convert your Folder/Package int git Folder/Package 
+Staging Area
+Commit  
+Push 
+
+git config --global user.name "your username"
+git config --global user.email "youremail"
+
+https://github.com/krishnasoftwaretrainer/
+
+https://github.com/krishnasoftwaretrainer/SeleniumSampleGit.git 
+--------
+git remote add origin https://github.com/krishnasoftwaretrainer/CICDPROJECT_7pmBatch.git
+
+ Waits 
+ github copilot
+ Jenkins
+ CSS Selector
+ XPath
+ Parallel Execution
+ Github Actions
+ AUTOIT:
+------
+Finder: https://www.autoitscript.com/site/AutoIt/downloads/
+Editor: https://www.autoitscript.com/site/autoit-script-editor/downloads/
+
+AutoIT:
+-----
+Finder: 
+Editor
+
+Runtime.getRuntime().exec("D:\\SELENIUM APR-2025\\AutoITScript\\NoukariResumeUpload.exe");
+
+https://github.com/krishnasoftwaretrainer/SeleniumSampleCICD.git
+
+Jenkins
+
+Waits:
+-----
+Synchronization:
+----------
+Implicit Wait:NoSuchelementException   
+Explicit Wait  
+Static Wait:Thred.sleep(); 
+Fluent Wait
