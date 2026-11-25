@@ -1258,3 +1258,29 @@ Implicit Wait:NoSuchelementException
 Explicit Wait  
 Static Wait:Thred.sleep(); 
 Fluent Wait
+
+CSS Selector
+ XPath
+ Parallel Execution
+ 
+ ID Name ClassName TagName LinkText Partial LinkText
+ 
+ CSS Selector XPath
+ ID Class Tag Attribute 
+ 
+ Absolute XPath:
+/html/body/div/div/div[2]/div[1]/div/div/form/div[1]/input
+
+ Relative XPath:
+ //tagname[@attribute="Value"]
+ //input[@aria-label="Username"]
+ //*[text()="Swag Labs"]
+ //input[@aria-label="Username" and @placeholder="Username" ]
+  //input[@aria-label="Username" or @placeholder="Usernam" ]
+ //*[normalize-space(text())="Swag Labs"]
+ //*[contains(@id,'ser-na')]
+ //*[starts-with(@id,'user')]
+ (//input)[3]  [Index]
+ //input[@placeholder="Username"]/parent::div
+//div[@class="form_group"]/child::input[@id="user-name"]
+ 

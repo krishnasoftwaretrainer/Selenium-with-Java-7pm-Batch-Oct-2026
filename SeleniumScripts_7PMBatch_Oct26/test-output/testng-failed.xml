@@ -3,11 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="pom.POM_By_Locators">
+      <class name="testngscripts.BeforeAfterGroup">
         <methods>
-          <include name="LoginSwag"/>
+          <include name="logoutTest"/>
+          <include name="productTest"/>
+          <include name="loginTest"/>
         </methods>
-      </class> <!-- pom.POM_By_Locators -->
+      </class> <!-- testngscripts.BeforeAfterGroup -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

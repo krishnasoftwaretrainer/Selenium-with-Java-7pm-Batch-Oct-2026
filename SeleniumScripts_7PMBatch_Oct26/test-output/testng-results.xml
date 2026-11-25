@@ -1,17 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-13T20:09:34 IST" name="Default suite" finished-at="2026-11-13T20:09:39 IST" duration-ms="5189">
+  <suite started-at="2026-11-25T20:06:22 IST" name="Default suite" finished-at="2026-11-25T20:06:22 IST" duration-ms="96">
     <groups>
+      <group name="regression">
+        <method signature="BeforeAfterGroup.logoutTest()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" name="logoutTest" class="testngscripts.BeforeAfterGroup"/>
+        <method signature="BeforeAfterGroup.paymentTest()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" name="paymentTest" class="testngscripts.BeforeAfterGroup"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="BeforeAfterGroup.loginTest()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" name="loginTest" class="testngscripts.BeforeAfterGroup"/>
+        <method signature="BeforeAfterGroup.registrationTest()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" name="registrationTest" class="testngscripts.BeforeAfterGroup"/>
+      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-11-13T20:09:34 IST" name="Default test" finished-at="2026-11-13T20:09:39 IST" duration-ms="5189">
-      <class name="pom.POM_By_Locators">
-        <test-method signature="LoginSwag()[pri:0, instance:pom.POM_By_Locators@1a451d4d]" started-at="2026-11-13T20:09:34 IST" name="LoginSwag" finished-at="2026-11-13T20:09:39 IST" duration-ms="5099" status="PASS">
+    <test started-at="2026-11-25T20:06:22 IST" name="Default test" finished-at="2026-11-25T20:06:22 IST" duration-ms="96">
+      <class name="testngscripts.BeforeAfterGroup">
+        <test-method is-config="true" signature="beforeSmoke()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" started-at="2026-11-25T20:06:22 IST" name="beforeSmoke" finished-at="2026-11-25T20:06:22 IST" duration-ms="11" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- LoginSwag -->
-      </class> <!-- pom.POM_By_Locators -->
+        </test-method> <!-- beforeSmoke -->
+        <test-method signature="loginTest()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" started-at="2026-11-25T20:06:22 IST" name="loginTest" finished-at="2026-11-25T20:06:22 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="beforeRegression()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" started-at="2026-11-25T20:06:22 IST" name="beforeRegression" finished-at="2026-11-25T20:06:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeRegression -->
+        <test-method signature="logoutTest()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" started-at="2026-11-25T20:06:22 IST" name="logoutTest" finished-at="2026-11-25T20:06:22 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutTest -->
+        <test-method signature="paymentTest()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" started-at="2026-11-25T20:06:22 IST" name="paymentTest" finished-at="2026-11-25T20:06:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentTest -->
+        <test-method is-config="true" signature="afterRegression()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" started-at="2026-11-25T20:06:22 IST" name="afterRegression" finished-at="2026-11-25T20:06:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterRegression -->
+        <test-method signature="registrationTest()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" started-at="2026-11-25T20:06:22 IST" name="registrationTest" finished-at="2026-11-25T20:06:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrationTest -->
+        <test-method is-config="true" signature="afterSmoke()[pri:0, instance:testngscripts.BeforeAfterGroup@5af3afd9]" started-at="2026-11-25T20:06:22 IST" name="afterSmoke" finished-at="2026-11-25T20:06:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSmoke -->
+      </class> <!-- testngscripts.BeforeAfterGroup -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
