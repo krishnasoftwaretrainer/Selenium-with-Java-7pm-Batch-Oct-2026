@@ -64,7 +64,7 @@ public class BeforeAfterGroup {
 	  System.out.println("After Regression Group"); 
 	  }
 	 
-
+	  float a=10.5f;
 	
 /*
 	@BeforeGroups("smoke")
